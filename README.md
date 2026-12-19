@@ -55,7 +55,7 @@ vendron/
 | External motor supply + 5 V supply | Power |
 | Custom cabinet | Houses everything |
 
-Full wiring is in [`docs/hardware.md`](docs/hardware.md).
+Full wiring is in [`https://wokwi.com/projects/483839043034695681`](https://wokwi.com/projects/483839043034695681).
 
 ## Firmware
 
