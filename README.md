@@ -107,6 +107,3 @@ Full wiring is in [`https://wokwi.com/projects/483839043034695681`](https://wokw
 
 Never commit real Wi-Fi passwords or API keys. The sketch ships with placeholders.
 
-## License
-
-MIT, see [LICENSE](LICENSE).
